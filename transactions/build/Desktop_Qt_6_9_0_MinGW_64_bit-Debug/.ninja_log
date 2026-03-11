@@ -1,0 +1,11 @@
+# ninja log v6
+10	1297	7736980960179623	Bank_autogen/timestamp	c2a6644f8710e64e
+10	1297	7736980960179623	Bank_autogen/mocs_compilation.cpp	c2a6644f8710e64e
+10	1297	7736980960179623	C:/Users/Mpho/Documents/School2025/COS3711/Assignment1/Question2/question2/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/Bank_autogen/timestamp	c2a6644f8710e64e
+10	1297	7736980960179623	C:/Users/Mpho/Documents/School2025/COS3711/Assignment1/Question2/question2/build/Desktop_Qt_6_9_0_MinGW_64_bit-Debug/Bank_autogen/mocs_compilation.cpp	c2a6644f8710e64e
+2341	27465	7736980972628858	CMakeFiles/Bank.dir/mainwindow.cpp.obj	50906a99b9bd9d6c
+2323	27467	7736980972448998	CMakeFiles/Bank.dir/Bank_autogen/mocs_compilation.cpp.obj	805a3656d4912e3b
+2336	27469	7736980972578884	CMakeFiles/Bank.dir/transactionlist.cpp.obj	5b5b398c50c4ad6c
+2327	27476	7736980972488937	CMakeFiles/Bank.dir/main.cpp.obj	99dfef5a4a7fa802
+2331	27479	7736980972538914	CMakeFiles/Bank.dir/transaction.cpp.obj	fbf61a4e56e4fbcb
+27480	31722	7736981224010112	Bank.exe	474f6e53d25d9eb
